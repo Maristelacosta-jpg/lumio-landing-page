@@ -14,7 +14,9 @@ Depois, visite <http://localhost:4173>.
 
 ## Publicação
 
-Cada push para a branch `main` publica o site automaticamente no GitHub Pages por meio do workflow em `.github/workflows/pages.yml`. O workflow também tenta habilitar o Pages automaticamente na primeira execução. Acompanhe a execução em **Actions**. Quando terminar, o site estará em:
+Na primeira vez, habilite a publicação no repositório: abra **Settings → Pages**, escolha **GitHub Actions** em **Build and deployment** e salve. Depois, em **Actions**, execute novamente **Deploy to GitHub Pages** se a execução estiver aguardando aprovação. A partir daí, cada push para `main` publica o site automaticamente pelo workflow em `.github/workflows/pages.yml`.
+
+Quando a publicação concluir, o site estará em:
 
 <https://maristelacosta-jpg.github.io/lumio-landing-page/>
 
